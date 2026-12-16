@@ -1,214 +1,54 @@
-<div align="center">
-
 # Olá, eu sou o Naylton Nobre! 👋
 
-### Desenvolvedor de Software | Dados & Business Intelligence
+### Supervisor de Suporte | Analista de Dados & BI | Sistemas e Automação
 
-Desenvolvo sistemas web, soluções SaaS, automações e projetos orientados a dados, transformando necessidades de negócio em aplicações funcionais, escaláveis e eficientes.
+Construo sistemas que resolvem problema de operação de verdade: SaaS em produção, automação de processos, dashboards de indicadores e suporte que escala sem virar bagunça.
 
-📍 Fortaleza, Ceará — Brasil
-
-<br>
-
-<a href="https://www.linkedin.com/in/nayltonnobredev" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Naylton%20Nobre-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://github.com/nayltonmnobre" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-nayltonmnobre-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-</div>
-
----
+📍 Fortaleza, Ceará — Brasil · Remoto ou presencial/híbrido na região metropolitana
+🔗 [LinkedIn](https://www.linkedin.com/in/nayltonnobredev/)
 
 ## 👨‍💻 Sobre mim
 
-Sou desenvolvedor de software e profissional de Dados e Business Intelligence, com experiência na criação e manutenção de sistemas web, análise de dados, desenvolvimento de dashboards, indicadores de desempenho e automação de processos.
+Profissional de tecnologia com trajetória em suporte técnico, sistemas, dados e liderança de operação:
 
-Atualmente, estou desenvolvendo soluções próprias por meio da **nFlow Analytics**, unindo desenvolvimento de software, análise de dados e tecnologia aplicada à gestão de negócios.
+- **Supervisão de suporte:** liderei equipe de 7 pessoas (time remoto + supervisão geral), com cerca de **300 chamados/mês**, KPIs de atendimento e melhoria contínua de processos.
+- **Dados & BI:** SQL, Power BI e Python para dashboards, indicadores operacionais e análise de performance — incluindo experiência com KPIs do setor de telecom.
+- **Sistemas:** desenvolvimento e sustentação de sistemas internos, APIs, bancos de dados e automações que tiram trabalho manual da operação.
+- **Produtos próprios:** desenvolvo e mantenho SaaS em produção para negócios locais, do agendamento ao financeiro.
+- 🎓 Análise e Desenvolvimento de Sistemas (UniFanor Wyden), concluindo em dezembro de 2026.
 
-Minha atuação envolve:
+Busco oportunidades como Analista de Dados/BI, Analista de Sistemas/TI, Supervisor/Coordenador de Suporte, Customer Success e Automação/RPA — remoto no Brasil ou presencial/híbrido em Fortaleza e região metropolitana.
 
-* Desenvolvimento de sistemas web e plataformas SaaS;
-* Criação de interfaces responsivas e aplicações mobile-first;
-* Desenvolvimento e integração de APIs;
-* Modelagem e gerenciamento de bancos de dados;
-* Automação de processos com Python;
-* Criação de dashboards e relatórios gerenciais;
-* Análise de indicadores e dados operacionais;
-* Estruturação de sistemas com controle de usuários, permissões e auditoria.
+## 🚀 Projetos
 
----
+### 💈 Nossobarbeiro — gestão e agendamento para barbearias
+SaaS multi-tenant **em operação**: agendamento online pelo cliente com horários reais e lista de espera, confirmação e lembretes automáticos no WhatsApp da própria barbearia, sinal opcional via Pix/cartão (Mercado Pago), agenda em tempo real por barbeiro e painel do dono com faturamento, ticket médio, ocupação, faltas e comissões da equipe.
+`TypeScript · Next.js/React (PWA) · NestJS · PostgreSQL/Prisma · Redis/BullMQ · WebSocket · Docker/Nginx · AWS` — 250+ testes automatizados e backup diário.
 
-## 🚀 Projetos em desenvolvimento
+### 🥐 MeuPedido — pedidos, PDV e nota fiscal para padarias e confeitarias
+SaaS white-label **rodando em produção numa padaria**: app do cliente (PWA), totem de autoatendimento, PDV e WhatsApp geram o mesmo pedido; pagamento confirmado dispara ticket na produção, NFC-e direto na SEFAZ (com contingência) e aviso ao cliente no WhatsApp. Encomendas com agenda de retirada, financeiro com conciliação Mercado Pago e IA que lê boleto por foto/PDF.
+`TypeScript · React 19/Vite (PWA) · Fastify 5 · MariaDB · PHP + sped-nfe · Evolution API · Mercado Pago · Docker Compose · AWS Lightsail` — ~80 mil linhas de TypeScript, 730+ testes automatizados, ~300 rotas de API.
 
-### nFlow Analytics
-
-Empresa de tecnologia voltada para o desenvolvimento de softwares, soluções SaaS, análise de dados, automações e Business Intelligence.
-
-### nFlow Barber
-
-Sistema SaaS para gestão de barbearias, com foco em dispositivos móveis.
-
-Principais funcionalidades:
-
-* Agenda e gerenciamento de horários;
-* Cadastro de barbeiros e clientes;
-* Controle de atendimentos;
-* Registro de pagamentos;
-* Gestão de contas bancárias;
-* Controle de custos e comissões;
-* Dashboards financeiros e operacionais.
-
-### nFlow Desk
-
-Plataforma de suporte técnico e gestão de chamados para empresas de software.
-
-Principais funcionalidades:
-
-* Abertura e acompanhamento de chamados;
-* Comunicação entre cliente e suporte;
-* Controle de usuários e permissões;
-* Histórico de interações;
-* Indicadores de atendimento;
-* Logs para auditoria;
-* Integração com sistemas externos.
-
-### Plataforma de Gestão Financeira
-
-Sistema para organização e acompanhamento de operações financeiras empresariais.
-
-A plataforma contempla módulos como:
-
-* Contas a pagar e receber;
-* Fluxo de caixa;
-* Conciliação bancária;
-* Central de documentos;
-* Aprovação de pagamentos;
-* Gestão de empresas e usuários;
-* Relatórios financeiros;
-* Indicadores gerenciais.
-
----
+### 🧾 Plataforma de Gestão Financeira (BPO)
+Contas a pagar e receber, fluxo de caixa, conciliação bancária, central de documentos, aprovação de pagamentos, gestão de empresas e usuários, relatórios financeiros e indicadores gerenciais.
 
 ## 🛠️ Tecnologias
 
-### Front-end
-
-<div>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-</div>
-
-### Back-end e automação
-
-<div>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white">
-</div>
-
-### Banco de dados
-
-<div>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white">
-</div>
-
-### Dados e Business Intelligence
-
-<div>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/Business%20Intelligence-1F4E79?style=for-the-badge&logo=googleanalytics&logoColor=white">
-  <img src="https://img.shields.io/badge/Data%20Analysis-4285F4?style=for-the-badge&logo=googlesheets&logoColor=white">
-  <img src="https://img.shields.io/badge/Dashboards-FF6F00?style=for-the-badge&logo=metabase&logoColor=white">
-  <img src="https://img.shields.io/badge/KPIs-2E8B57?style=for-the-badge&logo=target&logoColor=white">
-</div>
-
-### Ferramentas
-
-<div>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-</div>
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-  <img
-    height="170"
-    src="./profile/stats.svg"
-    alt="Estatísticas do GitHub de Naylton Nobre"
-  />
-
-  <img
-    height="170"
-    src="./profile/top-langs.svg"
-    alt="Linguagens mais utilizadas por Naylton Nobre"
-  />
-
-</div>
-
----
+**Front-end:** TypeScript · JavaScript · React · Next.js · Vue.js · HTML5 · CSS3
+**Back-end e automação:** Node.js · NestJS · Fastify · Python · REST API · WebSocket
+**Banco de dados:** PostgreSQL · MySQL/MariaDB · Redis · SQL
+**Dados e BI:** Power BI · SQL · Python · Dashboards · KPIs
+**Infra e ferramentas:** Docker · AWS · Git/GitHub · Linux · Bash · VS Code
 
 ## 🎯 Áreas de interesse
 
 ```text
-Desenvolvimento Web
-Sistemas SaaS
-Arquitetura de Software
-Análise de Dados
-Business Intelligence
-Automação de Processos
-Dashboards e Indicadores
-Gestão Financeira
-Experiência do Usuário
+Sistemas SaaS · Arquitetura de Software · Análise de Dados · Business Intelligence
+Automação de Processos · Customer Success · Operação de Suporte · Indicadores de Gestão
 ```
-
----
-
----
 
 ## 🤝 Vamos nos conectar?
 
-Estou sempre aberto a trocar experiências sobre desenvolvimento de software, sistemas SaaS, análise de dados, automação e Business Intelligence.
-
-<br>
-
-<div align="center">
+Aberto a trocar experiências sobre SaaS, dados, BI, automação e operação de suporte — e a conversar sobre oportunidades nas áreas acima.
 
 ### Tecnologia, dados e software transformando processos em resultados.
-
-<br>
-
-<a href="https://www.linkedin.com/in/nayltonnobredev">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="mailto:SEU_EMAIL@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-</a>
-
-<a href="https://wa.me/55SEU_NUMERO">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-</a>
-
-<a href="https://www.instagram.com/SEU_USUARIO">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-
-</div>
-
