@@ -57,12 +57,8 @@ Aberto a trocar experiências sobre SaaS, dados, BI, automação e operação de
 
 ### Tecnologia, dados e software transformando processos em resultados.
 
-## 📊 GitHub em números
+## 📊 Contribuições
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nayltonmnobre&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub de Naylton Nobre" />
-  <img src="https://streak-stats.demolab.com/?user=nayltonmnobre&theme=tokyonight&hide_border=true" alt="Sequência de contribuições de Naylton Nobre" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nayltonmnobre/nayltonmnobre/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha comendo as contribuições do GitHub" />
