@@ -1,6 +1,10 @@
-# Olá, eu sou o Naylton Nobre! 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=180&section=header&text=Naylton%20Nobre&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="Naylton Nobre" />
+</p>
 
-### Supervisor de Suporte | Analista de Dados & BI | Sistemas e Automação
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Supervisor+de+Suporte;Dados+%26+BI+%7C+SQL+%7C+Power+BI;SaaS+em+produ%C3%A7%C3%A3o" alt="Supervisor de Suporte | Dados e BI | SaaS em produção" />
+</p>
 
 Construo sistemas que resolvem problema de operação de verdade: SaaS em produção, automação de processos, dashboards de indicadores e suporte que escala sem virar bagunça.
 
@@ -52,3 +56,14 @@ Automação de Processos · Customer Success · Operação de Suporte · Indicad
 Aberto a trocar experiências sobre SaaS, dados, BI, automação e operação de suporte — e a conversar sobre oportunidades nas áreas acima.
 
 ### Tecnologia, dados e software transformando processos em resultados.
+
+## 📊 GitHub em números
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nayltonmnobre&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub de Naylton Nobre" />
+  <img src="https://streak-stats.demolab.com/?user=nayltonmnobre&theme=tokyonight&hide_border=true" alt="Sequência de contribuições de Naylton Nobre" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nayltonmnobre/nayltonmnobre/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha comendo as contribuições do GitHub" />
+</p>
